@@ -11,7 +11,7 @@ ninja.data = [{
     },
   },{id: "nav-schedule",
           title: "Schedule",
-          description: "Full-day workshop schedule for October 9, 2026",
+          description: "Full-day workshop schedule · NeurIPS 2026, Atlanta · December 2026",
           section: "Navigation",
           handler: () => {
             window.location.href = "/schedule/";
@@ -23,8 +23,8 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/cfp/";
           },
-        },{id: "news-workshop-proposal-submitted-to-colm-2026-call-for-papers-coming-mid-may-2026-stay-tuned",
-          title: 'Workshop proposal submitted to COLM 2026. Call for papers coming Mid May 2026...',
+        },{id: "news-workshop-proposal-submitted-to-neurips-2026-atlanta-satellite-call-for-papers-coming-july-2026-stay-tuned",
+          title: 'Workshop proposal submitted to NeurIPS 2026 (Atlanta satellite). Call for papers coming July...',
           description: "",
           section: "News",},{
       id: 'light-theme',
